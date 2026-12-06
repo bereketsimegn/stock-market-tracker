@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ledgerline - Stock Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside id="nav"></aside>
+<main>
+  <div class="top">
+    <h1 id="title">Overview</h1>
+    <input class="search" id="q" placeholder="Search a ticker or company" aria-label="Search stocks">
+    <span class="pill"><span class="live"></span>Simulated live data</span>
+    <select class="pill" id="theme" aria-label="Colour theme"><option value="system">Device theme</option><option value="dark">Dark</option><option value="light">Light</option></select>
+    <button class="avatar-btn" id="me" data-go="profile" aria-label="Open profile"></button>
+  </div>
+  <div id="v-overview" class="view"></div>
+  <div id="v-watchlist" class="view"></div>
+  <div id="v-portfolio" class="view"></div>
+  <div id="v-alerts" class="view"></div>
+  <div id="v-profile" class="view"></div>
+</main>
+</div>
+<div id="toast" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
